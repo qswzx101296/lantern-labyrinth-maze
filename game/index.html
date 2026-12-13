@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Labyrinth — 提灯迷宫</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #070a16;
+    min-height: 100vh;
+    overflow: hidden;
+    font-family: Georgia, "Times New Roman", serif;
+  }
+  #wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background:
+      radial-gradient(900px 520px at 50% 38%, #16203f 0%, #0a0f22 55%, #05070f 100%);
+  }
+  canvas {
+    display: block;
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: auto;
+    aspect-ratio: 16 / 9;
+    background: #0a0f22;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(216, 178, 90, 0.35);
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: none;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720" aria-label="Lantern Labyrinth maze game"></canvas>
+</div>
+<script src="maze.js"></script>
+<script src="audio.js"></script>
+<script src="input.js"></script>
+<script src="render.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
